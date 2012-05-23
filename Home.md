@@ -1,0 +1,1 @@
+Welcome to the lpc2012 wiki!

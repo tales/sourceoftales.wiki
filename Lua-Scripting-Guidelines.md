@@ -14,6 +14,12 @@ Variables and functions should use lower case and underscores. Constants should 
 
     CONST_VALUE
     function some_function(some_parameter)
+Quest variables should contain faction if they're related to a faction, the area where the quest takes place or the NPC it has to do with, and a descriptive part.
+Examples:
+
+    soldier_goldenfields_taxes
+    goldenfields_widow
+ 
 Scope
 ======
 Use local variables and functions whenever possible.

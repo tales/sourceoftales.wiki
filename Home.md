@@ -1,1 +1,4 @@
-Welcome to the lpc2012 wiki!
+Welcome to the Source of Tales wiki!
+
+* [How to setup a local server](https://github.com/tales/sourceoftales/wiki/How-to-setup-a-local-server)
+* [Lua Scripting Guidelines](https://github.com/tales/sourceoftales/wiki/Lua-Scripting-Guidelines)

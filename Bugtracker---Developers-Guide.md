@@ -1,4 +1,5 @@
 **This page is still work-in-progress and its content open to discussion!**
+
 These are some instructions for developers about how to use our github bugtracker.
 
 Generally, bug labels (these funny colored things) can't be set by normal users, only by developers. This is a little guide what they mean and when to set them:
@@ -13,7 +14,7 @@ Generally, bug labels (these funny colored things) can't be set by normal users,
     <td>enhancement</td><td>Two meanings: the issue is accepted by the development team (just ask about it in IRC), and it's adding new game features, not only correcting bugs</td>
   </tr>
   <tr>
-    <td>upstream</td><td>The upstream labels are for marking bugs that have to be fixed in the mana client/server instead of just changing game data. They should contain a link to a manasource bug report.</td>
+    <td>upstream</td><td>The upstream labels are for marking bugs that have to be fixed in the mana client/server instead of just changing game data. They should contain a link to a <a href="http://bugs.manasource.org/">manasource bug report</a>.</td>
   </tr>
   <tr>
     <td>website</td><td>Changes on the website have to be made (content, wiki, worldmap, ...)</td>

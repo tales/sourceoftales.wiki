@@ -34,7 +34,9 @@ Use whitespaces between the parameters in a function call:
     some_function(para1, para2, para3)
 And between elements in calculations:
 
+```lua
     local x = ((5 + 4) * 3) / 1.5
+```
 
 Line length
 ======
@@ -44,16 +46,41 @@ One reason for this is to keep code readable. In such cases it would often be be
 
 In case of NPC dialogue, the line break and indentation should look like this:
 
-    say("Lot's of text that exceeds the length of one line, "..
+```lua
+    say("Lot's of text that exceeds the length of one line, " ..
         "so we continue the dialogue in the next line.")
+```
+
+When you indent a table definition please let it look like this:
+
+```lua
+        local choices = {
+            "In the kitchen? I'm a strong fighter!",
+            "Alright, thank you, where do I have to go?",
+            "I was promised fame and gold for joining the army!",
+            "this is a long long long long long long long long "
+            .. "multiline text that works fine here"
+        }
+```
+
+Long function calls can be splitted like this:
+
+```lua
+        local hp_loss = being_damage(my_being, some_factor * 0.001, 3,
+                                     chr_get_level(ch, 
+                                                   "Magic_Firelion") * 10,
+                                     DAMAGE_MAGICAL, ELEMENT_FIRE, ch,
+                                     "Magic_Firelion")
+```
 
 Avoid hard coded numbers
 ======
 Values that are needed in several scripts should be defined as global constants.
 
 When using functions that e.g. involve items, use their names instead of ID's. This makes the code much more readable.
-
+```lua
     -- good:
     local item_amount = chr_inv_count(ch, true, true, "Item")
     -- bad:
     local item_amount = chr_inv_count(ch, true, true, 1)
+```

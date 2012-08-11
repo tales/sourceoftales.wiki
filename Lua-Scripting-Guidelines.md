@@ -12,26 +12,36 @@ Always use descriptive names, so other people reading your code can easily see w
 
 Variables and functions should use lower case and underscores. Constants should use all upper case and underscores.
 
+```lua
     CONST_VALUE
     function some_function(some_parameter)
+```
+
 Quest variables should contain faction if they're related to a faction, the area where the quest takes place or the NPC it has to do with, and a descriptive part.
 Examples:
 
+```lua
     soldier_goldenfields_taxes
     goldenfields_widow
+```
  
 Scope
 ======
 Use local variables and functions whenever possible.
 If you need to use global variables and functions, make sure to have unique names. This can be done by using descriptive function names and involving the quest or NPC name into the variable name.
 
+```lua
     local value = 3
     questname_value = 3
+```
+
 Whitespaces
 ======
 Use whitespaces between the parameters in a function call:
 
+```lua
     some_function(para1, para2, para3)
+```
 And between elements in calculations:
 
 ```lua

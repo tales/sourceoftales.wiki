@@ -83,6 +83,16 @@ Long function calls can be splitted like this:
                                      "Magic_Firelion")
 ```
 
+Even nice is when you work with a variable to keep the actual function call a bit cleaner:
+
+```lua
+        local hit_chance = chr_get_level(ch, "Magic_Firelion") * 10
+        local hp_loss = being_damage(my_being, some_factor * 0.001, 3,
+                                     hit_chance,
+                                     DAMAGE_MAGICAL, ELEMENT_FIRE, ch,
+                                     "Magic_Firelion")
+```
+
 Avoid hard coded numbers
 ======
 Values that are needed in several scripts should be defined as global constants.

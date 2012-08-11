@@ -57,9 +57,10 @@ One reason for this is to keep code readable. In such cases it would often be be
 In case of NPC dialogue, the line break and indentation should look like this:
 
 ```lua
-    say("Lot's of text that exceeds the length of one line, " ..
-        "so we continue the dialogue in the next line.")
+    say("Lot's of text that exceeds the length of one line, "
+        .. "so we continue the dialogue in the next line.")
 ```
+So split the strings and indent the new line to the opening `(`.
 
 When you indent a table definition please let it look like this:
 

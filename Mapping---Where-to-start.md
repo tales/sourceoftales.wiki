@@ -14,4 +14,4 @@ Remember, we don't guarantee that your map is used in the game! That depends on 
 
 **Please do not simply start mapping without discussing it with us before!** Your work might be useless for us and will probably not be included in the repository.
 
-<Next part of the mapping guide>
+[[Next part of the mapping guide|Mapping - Map layout]]

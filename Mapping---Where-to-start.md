@@ -4,7 +4,9 @@ This is not a guide about how to map, but how to prepare your environment for ma
 We use tiled as map editor, you can get it from [http://www.mapeditor.org/](http://www.mapeditor.org/).
 
 ## Cloning the repository
+Register on [github.com](http://github.com/) and fork our repository (tales/sourceoftales, just press the fork button at the top right of the page). You can then work in you fork and push your changes there, so we can review them and consider pulling them into main repository.
 
+See githubs [Tutorial](http://learn.github.com/p/intro.html) about what GIT is and how to use it. You'll need some basic git knowledge to keep your fork up to date and push your own commits to it.
 
 ## Where to begin
 Best thing is to ask in [[IRC|Contact]] what is currently needed. We'll **try** to give you a simple taks for the start then.

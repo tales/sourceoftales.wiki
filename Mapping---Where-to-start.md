@@ -1,7 +1,7 @@
 This is not a guide about how to map, but how to prepare your environment for mapping and where to start mapping.
 
 ## Installing Tiled QT
-
+We use tiled as map editor, you can get it from [http://www.mapeditor.org/](http://www.mapeditor.org/).
 
 ## Cloning the repository
 

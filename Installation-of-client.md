@@ -9,7 +9,7 @@ We offer binary packages for some systems. Is your system missing?
 Download the client from here: [http://manasource.org/files/windows/mana-0.6-lpc2012-win32.exe](http://manasource.org/files/windows/mana-0.6-lpc2012-win32.exe)
 
 ## Fedora
-Follow this instructions: [http://software.opensuse.org/download/package?project=home:Ablu&package=mana-lpc2012](http://software.opensuse.org/download/package?project=home:Ablu&package=mana-lpc2012)
+Follow these instructions: [http://software.opensuse.org/download/package?project=home:Ablu&package=mana-lpc2012](http://software.opensuse.org/download/package?project=home:Ablu&package=mana-lpc2012)
 
 ## Arch Linux
 You can find the package in the AUR: [https://aur.archlinux.org/packages.php?ID=61388](https://aur.archlinux.org/packages.php?ID=61388)

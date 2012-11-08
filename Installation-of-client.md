@@ -18,8 +18,8 @@ You can find the package in the AUR: [https://aur.archlinux.org/packages.php?ID=
 ```bash
     # Clone the repository
     git clone git://github.com/mana/mana.git
-    # Switch to the lpc2012 branch
-    git checkout lpc2012
+    # Switch to the lpc tag
+    git checkout lpc2012submission
     # configure make and install. When error occurs it stops
     cmake . && make && sudo make install
 

@@ -73,7 +73,7 @@ The game servers keep running, so you can later join again. In case you
 want to stop them as well:
 
     killall manaserv-game
-    sleep5
+    sleep 5
     killall manaserv-account
 
 

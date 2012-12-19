@@ -15,6 +15,9 @@ Follow these instructions: [http://software.opensuse.org/download/package?projec
 You can find the package in the AUR: [https://aur.archlinux.org/packages.php?ID=61388](https://aur.archlinux.org/packages.php?ID=61388)
 
 # Compiling from source
+
+Make sure you have all the [client depencencies](http://doc.manasource.org/dependencies) installed. Then:
+
 ```bash
     # Clone the repository
     git clone git://github.com/mana/mana.git

@@ -21,6 +21,7 @@ Make sure you have all the [client depencencies](http://doc.manasource.org/depen
 ```bash
     # Clone the repository
     git clone git://github.com/mana/mana.git
+    cd mana
     # Switch to the lpc tag
     git checkout lpc2012submission
     # configure make and install. When error occurs it stops

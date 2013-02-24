@@ -6,7 +6,7 @@ We offer binary packages for some systems. Is your system missing?
 [[Contact]] us if you can help us providing packages for more systems.
 
 ## Windows
-Download the client from here **(Recent version follows soon)**: [http://manasource.org/files/windows/mana-0.6-lpc2012-win32.exe](http://manasource.org/files/windows/mana-0.6-lpc2012-win32.exe)
+Download the client from here: [http://ablu.fedorapeople.org/mana-0.6-lpc2012-win32.exe](http://ablu.fedorapeople.org/mana-0.6-lpc2012-win32.exe)
 
 ## Fedora
 Follow these instructions **(Recent version follows soon)**: [http://software.opensuse.org/download/package?project=home:Ablu&package=mana-lpc2012](http://software.opensuse.org/download/package?project=home:Ablu&package=mana-lpc2012)

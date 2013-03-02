@@ -58,7 +58,7 @@ to get have a local testing server, which comes useful for development.
     # but use the content as provided in the -d directory
     # The parameters --server and --port tells the mana client to directly
     # connect to the server we just setup.
-    src/mana -u -d ../lpc2012 --server=localhost --port 9601
+    src/mana -u -d ../sourceoftales --server=localhost --port 9601
 
 
 Now you should see the mana client started ready to login onto the local testing server.

@@ -37,7 +37,7 @@ to get have a local testing server, which comes useful for development.
     cd sourceoftales
     # prepare the configuration for the servers.
     cp manaserv.xml.example manaserv.xml
-    # create a database which holds all useraccounts.
+    # create a database which holds all user accounts.
     cat ../manaserv/src/sql/sqlite/createTables.sql | sqlite3 mana.db
     cd ..
 
@@ -61,12 +61,12 @@ to get have a local testing server, which comes useful for development.
     src/mana -u -d ../sourceoftales --server=localhost --port 9601
 
 
-Now you should see the mana client started ready to login onto the local testing server.
+Now you should see the mana client started and you are ready to log onto the local testing server.
 
 It is ready to register an account at your local server, so click on
 'Register' and provide a username, password and an email address.
-The emailaddress is not needed for local testing, but it is intended
-to be used for password reset, but unfortunatly you need to provide an
+The email address is not needed for local testing, but it is intended
+to be used for password reset, but unfortunately you need to provide an
 email address which looks reasonable.
 
 The game servers keep running, so you can later join again. In case you

@@ -27,8 +27,10 @@ to get have a local testing server, which comes useful for development.
     # setup client
     git clone git://github.com/mana/mana.git
     cd mana
-    cmake .
-    make
+    # Switch to the lpc tag
+    git checkout lpc2012
+    # configure make and install. When error occurs it stops
+    cmake . && make && sudo make install
     cd ..
 
 

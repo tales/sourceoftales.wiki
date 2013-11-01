@@ -1,34 +1,32 @@
-This page shows how to install the client in order to be able to play
-Source of Tales.
+This page shows how to install the client in order to be able to play Source of Tales.
 
 # Binary Packages
-We offer binary packages for some systems. Is your system missing?
-[[Contact]] us if you can help us providing packages for more systems.
 
-## Windows
-Download the client from here: [http://ablu.fedorapeople.org/mana-0.6-lpc2012-win32.exe](http://ablu.fedorapeople.org/mana-0.6-lpc2012-win32.exe)
+No binary packages are available at this time.
 
-## Fedora
-Follow these instructions **(Recent version follows soon)**: [http://software.opensuse.org/download/package?project=home:Ablu&package=mana-lpc2012](http://software.opensuse.org/download/package?project=home:Ablu&package=mana-lpc2012)
+# Compiling with the Qt SDK
 
-## Arch Linux
-You can find the package in the AUR: [https://aur.archlinux.org/packages.php?ID=61388](https://aur.archlinux.org/packages.php?ID=61388)
+* Install the [Qt SDK](http://qt-project.org/downloads) for your operating system. The "Qt Online Installer" is recommended because it makes updating easier. Install at least the 'Essential modules' of the most recent Qt version for your target platform. The installer always includes the Qt Creator IDE that we will use to compile & run the client.
 
-# Compiling from source
+* Clone the [tales-client](https://github.com/tales/tales-client) using [GitHub for Mac](http://mac.github.com/), [GitHub for Windows](http://windows.github.com/) or from the command line: `git clone https://github.com/tales/tales-client.git`
 
-Make sure you have all the [client depencencies](http://doc.manasource.org/dependencies) installed. Then:
+* Launch Qt Creator and open `manamobile.pro`. It should automatically suggest to configure the project with the installed Qt version and a location for building the project. When everything looks good, accept these settings.
+
+* Press the Run button in the bottom-right to compile & launch the game!
+
+# Compiling from the command line
+
+Make sure a recent version of Qt (>= 5.1) is installed on your system, then perform the following commands:
 
 ```bash
-    # Clone the repository
-    git clone git://github.com/mana/mana.git
-    cd mana
-    # Switch to the lpc tag
-    git checkout lpc2012
-    # configure make and install. When error occurs it stops
-    cmake . && make && sudo make install
-
-    # Done :)
+git clone https://github.com/tales/tales-client.git
+cd tales-client
+qmake && make
+cd example
+./tales
 ```
+It is currently important that the client is run from the "example" folder.
 
 # Problems?
-When you have problems with installing [[Contact]] us!
+
+When you have problems following these instructions, [[contact]] us!

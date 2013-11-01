@@ -1,10 +1,10 @@
 This page shows how to install the client in order to be able to play Source of Tales.
 
-# Binary Packages
+## Binary Packages
 
 No binary packages are available at this time.
 
-# Compiling with the Qt SDK
+## Compiling with the Qt SDK
 
 * Install the [Qt SDK](http://qt-project.org/downloads) for your operating system. The "Qt Online Installer" is recommended because it makes updating easier. Install at least the 'Essential modules' of the most recent Qt version for your target platform. The installer always includes the Qt Creator IDE that we will use to compile & run the client.
 
@@ -14,7 +14,7 @@ No binary packages are available at this time.
 
 * Press the Run button in the bottom-right to compile & launch the game!
 
-# Compiling from the command line
+## Compiling from the command line
 
 Make sure a recent version of Qt (>= 5.1) is installed on your system, then perform the following commands:
 

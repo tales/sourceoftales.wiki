@@ -39,9 +39,9 @@ To start your newly made game server, you can use this script:
     # now start the game servers, leave out if testing on our server.
     cd ~/sourceoftales/sourceoftales
     # run the servers in the background, so they don't block the script here.
-    screen -d -m ../manaserv/manaserv-account
+    screen -d -m ../manaserv/src/manaserv-account
     sleep 5
-    screen -d -m ../manaserv/manaserv-game
+    screen -d -m ../manaserv/src/manaserv-game
     sleep 5
     cd ..
 

@@ -30,10 +30,12 @@ server, which is useful to have for development.
     cat ../manaserv/src/sql/sqlite/createTables.sql | sqlite3 mana.db
     cd ..
 
-The local server is now ready to use. If you haven't already done so, 
+Your local server is almost ready to use. If you haven't already done so, 
 make sure to look over the "Installation of client" wiki page to learn 
 how to install the client.
 
+Make sure to edit the `net_clientDataUrl` value and any other configuration 
+you need to address in manaserv.xml before you start the server.
 To start your newly made game server, you can use this script:
 
     # now start the game servers, leave out if testing on our server.

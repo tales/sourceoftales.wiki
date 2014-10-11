@@ -16,7 +16,7 @@ No binary packages are available at this time.
 
 ## Compiling from the command line
 
-Make sure a recent version of Qt (>= 5.1) is installed on your system, then perform the following commands:
+Perform the following commands:
 
 ```bash
 sudo apt-get install --yes g++ gcc qt5-default qtdeclarative5-dev qtdeclarative5-qtquick2-plugin qtdeclarative5-window-plugin libqt5qml-quickcontrols

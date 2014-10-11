@@ -19,11 +19,15 @@ No binary packages are available at this time.
 Make sure a recent version of Qt (>= 5.1) is installed on your system, then perform the following commands:
 
 ```bash
+sudo apt-get install --yes g++ gcc qt5-default qtdeclarative5-dev qtdeclarative5-qtquick2-plugin qtdeclarative5-window-plugin libqt5qml-quickcontrols
+
+mkdir -p ~/sourceoftales
+cd ~/sourceoftales
 git clone https://github.com/tales/tales-client.git
 cd tales-client
 qmake && make
 cd example
-./tales
+../bin/tales --server 127.0.0.1
 ```
 It is currently important that the client is run from the "example" folder.
 

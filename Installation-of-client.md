@@ -19,7 +19,7 @@ No binary packages are available at this time.
 Perform the following commands:
 
 ```bash
-sudo apt-get install --yes g++ gcc qt5-default qtdeclarative5-dev qtdeclarative5-qtquick2-plugin qtdeclarative5-window-plugin libqt5qml-quickcontrols
+sudo apt-get install --yes build-essential qt5-default qtdeclarative5-dev qtdeclarative5-qtquick2-plugin qtdeclarative5-window-plugin libqt5qml-quickcontrols
 
 mkdir -p ~/sourceoftales
 cd ~/sourceoftales

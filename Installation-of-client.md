@@ -21,6 +21,8 @@ Perform the following commands:
 ```bash
 sudo apt-get install --yes build-essential qt5-default qtdeclarative5-dev qtdeclarative5-qtquick2-plugin qtdeclarative5-window-plugin libqt5qml-quickcontrols
 
+Note, On recent versions of debian wheezy: sudo apt-get install --yes build-essential qt5-default qtdeclarative5-dev qml-module-qtquick-controls qml-module-qtquick2 qml-module-qtquick-window2
+
 mkdir -p ~/sourceoftales
 cd ~/sourceoftales
 git clone https://github.com/tales/tales-client.git

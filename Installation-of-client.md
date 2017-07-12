@@ -28,7 +28,7 @@ cd ~/sourceoftales
 git clone https://github.com/tales/tales-client.git
 cd tales-client
 qbs install -f manamobile.qbs --install-root build/
-build/bin/tales
+build/bin/tales-client
 ```
 It is currently important that the client is run from the "example" folder.
 

@@ -27,6 +27,8 @@ git clone git://github.com/tales/sourceoftales.git
 cd sourceoftales
 # prepare the configuration for the servers.
 cp manaserv.xml.example manaserv.xml
+# copy everything from manaserv/scripts/lua to sourceoftales/scripts
+cp ../manaserv/scripts/lua/ scripts/ -r
 # create a database which holds all user accounts.
 cat ../manaserv/src/sql/sqlite/createTables.sql | sqlite3 mana.db
 cd ..
